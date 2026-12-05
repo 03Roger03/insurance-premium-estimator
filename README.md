@@ -112,9 +112,6 @@ python -m http.server 8000   # 然後瀏覽 http://localhost:8000
 
 也可以在 GitHub repo 的 **Settings → Pages** 選擇 `main` 分支，直接發佈成線上展示網站。
 
-## 個人貢獻
-
-本專案由本人獨立完成，包含介面設計、前端程式與 Make 自動化流程規劃。
 
 ## 結果圖表
 
