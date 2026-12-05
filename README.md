@@ -8,6 +8,8 @@
 ![Make](https://img.shields.io/badge/automation-Make-6D00CC)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**線上展示：<https://03roger03.github.io/insurance-premium-estimator/>**（未連接 Webhook，使用內建示範模型）
+
 本專案以「保險前置篩選」為情境，目標是把原本需要業務人工試算、回信的流程，縮短成使用者在網頁上一次送出即可取得結果。前端負責表單驗證與結果呈現，後端流程（推論、寫入試算表、寄送 Email）交由 Make 自動化平台串接，前後端以一個 JSON Webhook 介面解耦。
 
 | 項目 | 內容 |
@@ -98,7 +100,7 @@ base += 子女數 × 320
 
 ## 快速開始
 
-不需安裝任何套件，直接用瀏覽器開啟即可：
+最快的方式是直接開啟[線上展示](https://03roger03.github.io/insurance-premium-estimator/)。若要在本機執行，不需安裝任何套件，直接用瀏覽器開啟即可：
 
 ```powershell
 # 方式一：直接開啟
@@ -109,9 +111,6 @@ python -m http.server 8000   # 然後瀏覽 http://localhost:8000
 ```
 
 若要接上真正的 Make 流程，將 `script.js` 第 6 行的 `WEBHOOK_URL` 改成自己的 Webhook 網址。
-
-也可以在 GitHub repo 的 **Settings → Pages** 選擇 `main` 分支，直接發佈成線上展示網站。
-
 
 ## 結果圖表
 
